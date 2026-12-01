@@ -8,7 +8,7 @@ const PAGE_LINKS = {
   search: "search.html",
   whatsapp: "https://wa.me/94XXXXXXXXX", // Replace with your WhatsApp number
   telegram: "https://t.me/YOUR_CHANNEL", // Replace with your Telegram channel
-  pastPapers: "chemistry-past-papers.html",
+  pastPapers: "https://chemisy-past-papers.smartclassroom-lk-com.workers.dev",
   markingSchemes: "chemistry-marking-schemes.html",
   schoolPapers: "chemistry-school-papers.html",
   shortNotes: "chemistry-short-notes.html",
